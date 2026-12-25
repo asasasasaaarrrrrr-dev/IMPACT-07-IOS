@@ -1,0 +1,25 @@
+name: IMPACT07
+options:
+  deploymentTarget:
+    iOS: '26.0'
+targets:
+  IMPACT07:
+    type: application
+    platform: iOS
+    sources:
+      - path: IMPACT07/ImpactApp.swift
+      - path: IMPACT07/Web
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.montex.impact07
+        SWIFT_VERSION: '5.0'
+        TARGETED_DEVICE_FAMILY: '1,2'
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: 'IMPACT / 07'
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: 'UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight'
+        MARKETING_VERSION: '0.1'
+        CURRENT_PROJECT_VERSION: '1'
